@@ -17,6 +17,8 @@
 
 # 2. Technical knowledge
 
+## Generic info
+
 ## Requests & Responses
 * [Packet capture](./2.1-‐-Packet-capture)
 * [SSL](./2.2-‐-SSL-Packets)
