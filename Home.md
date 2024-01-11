@@ -1,1 +1,1 @@
-# Medal Of Honor Heroes 2 Server Wiki
+Medal Of Honor Heroes 2 Server Wiki
