@@ -2,17 +2,17 @@
 
 # 1. About Medal Of Honor Heroes 2
 
-## Weapons
+* Weapons
 
-## Online Characters
+* Online Characters
 
-## Maps
+* Maps
 
-## Game modes
+* Game modes
 
-## Videos
+* Videos
 
-## Key features
+* Key features
 
 
 # 2. Technical knowledge
