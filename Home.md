@@ -1,6 +1,6 @@
 **Medal Of Honor Heroes 2 Server Wiki**
 
-# 1. About Medal Of Honor Heroes 2
+# 1. About Medal Of Honor: Heroes 2
 
 * Weapons
 
@@ -19,6 +19,6 @@
 
 ## Requests & Responses
 * [Packet capture](./2.1-‐-Packet-capture)
-* [SSL](./2.2-ssl)
-* [TCP](./2.3-tcp)
-* [UDP](./2.4-udp)
+* [SSL](./2.2-‐-SSL-Packets)
+* [TCP](./2.3-‐-TCP-Packets)
+* [UDP](./2.4-‐-UDP-Packets)
