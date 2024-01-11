@@ -1,6 +1,6 @@
 **Medal Of Honor Heroes 2 Server Wiki**
 
-# 1. About Medal Of Honor: Heroes 2
+# 1. About the game
 
 * Weapons
 
