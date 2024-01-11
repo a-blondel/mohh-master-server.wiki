@@ -18,7 +18,7 @@
 # 2. Technical knowledge
 
 ## Requests & Responses
-* [Packet capture](./2.1-packet-capture)
+* [Packet capture](./2.1---Packet-capture)
 * [SSL](./2.2-ssl)
 * [TCP](./2.3-tcp)
 * [UDP](./2.4-udp)
