@@ -3,4 +3,4 @@
 ## Table of content
 
 ### Requests & Responses
-* [SSL](../1.1-‐-SSL-Packets)
+* [SSL](./1.1-‐-SSL-Packets)
