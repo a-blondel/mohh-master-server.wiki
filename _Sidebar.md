@@ -1,9 +1,9 @@
 # [Home][home]
 # Requests & Responses
-## [SSL][ssl]
-## [TCP][tcp]
-## [UDP][udp]
-## [Packet captures][captures]
+* [SSL][ssl]
+* [TCP][tcp]
+* [UDP][udp]
+* [Packet captures][captures]
 
 [home]: https://github.com/a-blondel/mohh2-wii-server/wiki/Home
 [ssl]: https://github.com/a-blondel/mohh2-wii-server/wiki/1.1-‐-SSL-Packets
