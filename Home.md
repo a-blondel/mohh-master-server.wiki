@@ -19,7 +19,7 @@
 
 ## Generic info
 
-The engine of the game is the [EAGL](https://en.wikipedia.org/wiki/EA_Vancouver#EA_Graphics_Library)
+The engine of the game is the [EAGL](https://en.wikipedia.org/wiki/EA_Vancouver#EA_Graphics_Library)  
 The networking seems to be based on an early version of the [EA WebKit/DirtySDK](https://gpl.ea.com/)
 
 
