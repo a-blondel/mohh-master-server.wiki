@@ -120,7 +120,7 @@ Also known as capture the flag, this mode involves two teams and the objective i
 
 Hard to find great video recording quality. Here is some recommendations.
 
-https://www.youtube.com/watch?v=Ibf9a3Kr02g
+- https://www.youtube.com/watch?v=Ibf9a3Kr02g
 
 **<u>GumperStain</u>**  
 
@@ -146,27 +146,31 @@ https://www.youtube.com/watch?v=Ibf9a3Kr02g
 
 # Key features
 
-**<u>Gameplay</u>**  
+When it comes to FPS not many people would think about the Wii, so the game couldn't spread widely. Also, the FPS scene had serious titles at the time, but they were on other platforms so it couldn't put the game into the lights.  
+
+Here is what made this game so great :
+
+
+- **<u>Gameplay</u>**  
 The feeling is similar to VR but without having to wear a headset, therefore no 360°... but on VR rotating is handled thanks to a joystick, while here it's based on the position of the cursor on screen (dead-zone perimeter)  
 With enough practice it's very intuitive, the aim tracking is very good, the dead-zone and sensitivity are configurable
 
-**<u>Slow TTK</u>**  
+- **<u>Slow TTK</u>**  
 Most FPS have fast TTK, which makes the gameplay often frustrating (camping, inability to win a fight when outnumbered, ...).  
 Thanks to a slow TTK, a better player has way more chance to win a fight even at disadvantage, or has the possibility to run to safety, it's way more strategic !
 
-**<u>Server List</u>**  
+- **<u>Server List</u>**  
 Like BF3, it is possible to choose the server we want to join, and even see who is inside before joining
 
-**<u>Custom games</u>**  
+- **<u>Custom games</u>**  
 Players can create a game with any rules they want : map, mode, ranked or not, public or private (for clan wars, glitch lobbies), allow or deny each category of weapons, friendly fire mode (off, on, reverse) + teamkills autokick, auto-balance, score/time limit, max players
 
-**<u>Up to 32 players</u>**  
+- **<u>Up to 32 players</u>**  
 Astonishing given that BF3 was capped at 24 players on PS3
 
-**<u>Weapon balance</u>**  
-The game was released before weapon attachments and unlocks in video games were a thing, therefore each weapon is standardized, no advantages for anyone  
-When it comes to weapon balance, each weapon class has its usages (SMG, HMG, Rifles, Scoped Rifles, Shotgun) and is mostly well balanced (except M1-Garand which is bad on Wii). Otherwise, explosive weapons like the Bazooka and grenades are mostly seen as unfair, therefore they are often banned on game creation anyway
+- **<u>Weapon balance</u>**  
+When it comes to weapon balance, each weapon class has its own usages (SMG, HMG, Rifles, Scoped Rifles, Shotgun, Explosives) and is mostly well balanced.  
+Explosive weapons (Bazooka & grenades) were seen as unfair, therefore they were oftenly banned
 
-**<u>In short</u>**  
-For starters, when it comes to FPS not many people would think about the Wii, so the game couldn't spread widely. Also, the FPS scene had serious titles at the time, but they were on other platforms so it couldn't put the game into the lights  
-To better understand how great was the game, I would recommend to read GameFAQs reviews and YouTube comments. To sum up, people who played it really liked it.
+# See also
+To better understand how great was the game, I would suggest to read GameFAQs reviews and YouTube comments. To sum up, people who played it really liked it.

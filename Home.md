@@ -2,12 +2,17 @@
 
 # 1. About the game
 
-* [Weapons](./1.1---Weapons)
-* [Online Characters](./1.2---Online-characters)
-* [Maps](./1.3---Maps)
-* [Game modes](./1.4-‐-Game-modes)
-* [Videos](./1.5-‐-Videos)
-* [Key features](./1.6-‐-Key-features)
+If you want to learn more about the game, please read this [page](./1---About-the-game)  
+
+Topics :
+
+* [Weapons](./1---About-the-game#Weapons)
+* [Online Characters](./1---About-the-game#Online-characters)
+* [Maps](./1---About-the-game#Maps)
+* [Game modes](./1---About-the-game#Game-modes)
+* [Videos](./1---About-the-game#Videos)
+* [Key features](./1---About-the-game#Key-features)
+* [See also](./1---About-the-game#See-also)
 
 
 # 2. Technical knowledge
