@@ -2,7 +2,7 @@
 
 # 1. About the game
 
-If you want to learn more about the game, please read this [page](./1---About-the-game)  
+If you want to learn more about the game, please read this [page](./1-‐-About-the-game)  
 
 Topics :
 
