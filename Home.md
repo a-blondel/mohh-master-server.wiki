@@ -3,16 +3,11 @@
 # 1. About the game
 
 * [Weapons](./1.1---Weapons)
-
-* [Online Characters](./1.1-‐-Online-characters)
-
-* [Maps](./1.1-‐-Maps)
-
-* [Game modes](./1.1-‐-Game-modes)
-
-* [Videos](./1.1-‐-Videos)
-
-* [Key features](./1.1-‐-Key-features)
+* [Online Characters](./1.2---Online-characters)
+* [Maps](./1.3-‐-Maps)
+* [Game modes](./1.4-‐-Game-modes)
+* [Videos](./1.5-‐-Videos)
+* [Key features](./1.6-‐-Key-features)
 
 
 # 2. Technical knowledge
