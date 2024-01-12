@@ -7,12 +7,12 @@ If you want to learn more about the game, please read this [page](./1-‐-About-
 Topics :
 
 * [Weapons](./1-‐-About-the-game#weapons)
-* [Online Characters](./1---About-the-game#online-characters)
-* [Maps](./1---About-the-game#maps)
-* [Game modes](./1---About-the-game#game-modes)
-* [Videos](./1---About-the-game#videos)
-* [Key features](./1---About-the-game#key-features)
-* [See also](./1---About-the-game#see-also)
+* [Online Characters](./1-‐-About-the-game#online-characters)
+* [Maps](./1-‐-About-the-game#maps)
+* [Game modes](./1-‐-About-the-game#game-modes)
+* [Videos](./1-‐-About-the-game#videos)
+* [Key features](./1-‐-About-the-game#key-features)
+* [See also](./1-‐-About-the-game#see-also)
 
 
 # 2. Technical knowledge
