@@ -7,7 +7,7 @@
 * [Maps](./1.3---Maps)
 * [Game modes](./1.4-‐-Game-modes)
 * [Videos](./1.5-‐-Videos)
-* [Key features](./1.6---Key-features)
+* [Key features](./1.6-‐-Key-features)
 
 
 # 2. Technical knowledge
