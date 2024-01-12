@@ -2,17 +2,17 @@
 
 # 1. About the game
 
-* Weapons
+* [Weapons](./1.1-‐-Weapons)
 
-* Online Characters
+* [Online Characters](./1.1-‐-Online-characters)
 
-* Maps
+* [Maps](./1.1-‐-Maps)
 
-* Game modes
+* [Game modes](./1.1-‐-Game-modes)
 
-* Videos
+* [Videos](./1.1-‐-Videos)
 
-* Key features
+* [Key features](./1.1-‐-Key-features)
 
 
 # 2. Technical knowledge
