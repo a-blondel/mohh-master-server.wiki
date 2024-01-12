@@ -6,7 +6,7 @@
 * [Online Characters](./1.2---Online-characters)
 * [Maps](./1.3---Maps)
 * [Game modes](./1.4-‐-Game-modes)
-* [Videos](./1.5---Videos)
+* [Videos](./1.5-‐-Videos)
 * [Key features](./1.6---Key-features)
 
 
