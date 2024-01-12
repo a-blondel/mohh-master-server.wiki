@@ -2,7 +2,7 @@
 
 # 1. About the game
 
-* [Weapons](./1.1-‐-Weapons)
+* [Weapons](./1.1---Weapons)
 
 * [Online Characters](./1.1-‐-Online-characters)
 
