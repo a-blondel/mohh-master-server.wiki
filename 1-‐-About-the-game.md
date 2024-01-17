@@ -159,7 +159,7 @@ With enough practice it's very intuitive, the aim tracking is very good, the dea
 Most FPS have fast TTK, which makes the gameplay often frustrating (camping, inability to win a fight when outnumbered, ...).  
 Thanks to a slow TTK, a better player has way more chance to win a fight even at disadvantage, or has the possibility to run to safety, it's way more strategic !
 
-- **<u>Dedicated servers</u>** 
+- **<u>Dedicated servers</u>**  
 We all know how player-hosted games are frustrating, dedicated servers are undoubtedly a must ! 
 
 - **<u>Server List</u>**  
