@@ -30,7 +30,7 @@ NFS Hot pursuit,  NFS Undercover, NFS Nitro
 **Captures from the internet**  
 Burnout Paradise
 
-The only game that has a 100% packet match on UDP is **Burnout Paradise**. Also, NFS Most Wanted has some similarities (but not equality).
+The only game that has a 100% packet match on UDP is **<u>Burnout Paradise</u>**. Also, NFS Most Wanted has some similarities (but not equality).
 It was tried to forward MoHH2 UDP packets to NFSMW server, but the server don't handle them without modifications (see branch **feature/nfsmw-packet-forward** on the server repository).
 
 Conclusion : **requires more analysis on Burnous Paradise**. It could help to understand MoHH2 TCP/UDP packets.
