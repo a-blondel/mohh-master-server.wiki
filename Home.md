@@ -28,3 +28,10 @@ The networking seems to be based on an early version of the [EA WebKit/DirtySDK]
 * [SSL](./2.2-‐-SSL-Packets)
 * [TCP](./2.3-‐-TCP-Packets)
 * [UDP](./2.4-‐-UDP-Packets)
+
+## Tracks
+
+Our best track so far is to analyse **Burnout Paradise** because packets were equivalents.  
+We are also investigating a way to self-host the game.  
+
+See complete list of [tracks](./3-‐-Tracks)
