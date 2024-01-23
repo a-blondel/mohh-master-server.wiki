@@ -25,7 +25,7 @@ Capturing packets on other EA games could help to find similarities and gather i
 BF:BC2, BF3, MoH 2010, MoH AA, MoH Airborne (Revived version), NBA 07 & 08, NFS MW 2005, NFS Pro Street, NFS Underground 1 & 2, Tiger Woods 07 & 08, 
 
 **Untested games yet**  
-NFS Hot pursuit,  NFS Undercover, NFS Nitro
+NFS Hot pursuit,  NFS Undercover
 
 **Captures from the internet**  
 Burnout Paradise
