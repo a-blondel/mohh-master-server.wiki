@@ -22,13 +22,13 @@ Conclusion : **plausible, but requires more work**
 Capturing packets on other EA games could help to find similarities and gather info.
 
 **Tested games**  
-BF:BC2, BF3, MoH 2010, MoH AA, MoH Airborne (Revived version), NBA 07 & 08, NFS MW 2005, NFS Pro Street, NFS Underground 1 & 2, Tiger Woods 07 & 08, 
+BF:BC2, BF3, MoH 2010, MoH AA, MoH Airborne (Revived version), NBA 07 & 08, NFS MW 2005, NFS Pro Street, NFS Underground 1 & 2, Tiger Woods 07 & 08
 
 **Untested games yet**  
-NFS Hot pursuit,  NFS Undercover
+NFS Hot pursuit
 
 **Captures from the internet**  
-Burnout Paradise
+NFS Undercover, NFS Rivals, Burnout Paradise
 
 The only game that has a 100% packet match on UDP is **<u>Burnout Paradise</u>**. Also, NFS Most Wanted has some similarities (but not equality).
 It was tried to forward MoHH2 UDP packets to NFSMW server, but the server don't handle them without modifications (see branch **feature/nfsmw-packet-forward** on the server repository).
