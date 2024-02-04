@@ -1,6 +1,12 @@
-# MoHH2 PSP ad-hoc
+# MoHH2 PSP
+## ad-hoc
+Currently, the only available mode playable with PPSSPP  
 Tried packet capture on MoHH and MoHH2 on ad-hoc mode  
 Conclusion : Ad-Hoc protocol uses different packet type, so it is **unusable**
+## Infrastructure
+Requires a physical PSP (there is a PPSSPP build which handles infrastructure mode, but not the PSN yet)  
+After that, it would be required to create equivalent patches as on Wii to try our server (PSN handling, certificate check bypass, pw encoding bypass)  
+Conclusion : we can't tell if it would end up change anything to our problem, but it will help for the PSP revival
 
 # MoHH dedicated server installer
 https://www.reddit.com/r/PSP/comments/o1fe8o/looking_for_the_dedicated_server_installer_for/?rdt=36212  
