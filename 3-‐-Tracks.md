@@ -11,6 +11,9 @@ Conclusion : we can't tell if it would end up change anything to our problem, bu
 # MoHH dedicated server installer
 https://www.reddit.com/r/PSP/comments/o1fe8o/looking_for_the_dedicated_server_installer_for/?rdt=36212  
 https://www.reddit.com/r/psphacks/comments/19b87nx/dedicated_server_installer_for_medal_of_honor/  
+
+User manual (but not the .exe...) can be found here : https://web.archive.org/web/20080916163255/http://files.ea.com:80/downloads/eagames/official/moh/heroes/UHS_Files/ReadMe-NorthAmerica.txt
+
 Conclusion: We cannot tell how helpful it would be as we couldn't get our hands on it yet
 
 # MoH Vanguard (Wii)
