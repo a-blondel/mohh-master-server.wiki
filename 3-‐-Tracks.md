@@ -28,15 +28,15 @@ Conclusion : **plausible, but requires more work**
 Capturing packets on other EA games could help to find similarities and gather info.
 
 **Tested games**  
-BF:BC2, BF3, MoH 2010, MoH AA, MoH Airborne (Revived version), NBA 07 & 08, NFS MW 2005, NFS Pro Street, NFS Underground 1 & 2, Tiger Woods 07 & 08
+Burnout Paradise, BF:BC2, BF3, MoH 2010, MoH AA, MoH Airborne (Revived version), NBA 07 & 08, NFS MW 2005, NFS Pro Street, NFS Underground 1 & 2, Tiger Woods 07 & 08
 
 **Untested games yet**  
 NFS Hot pursuit
 
 **Captures from the internet**  
-NFS Undercover, NFS Rivals, Burnout Paradise
+NFS Undercover, NFS Rivals
 
-The only game that has a 100% packet match on UDP is **<u>Burnout Paradise</u>**. Also, NFS Most Wanted has some similarities (but not equality).
-It was tried to forward MoHH2 UDP packets to NFSMW server, but the server don't handle them without modifications (see branch **feature/nfsmw-packet-forward** on the server repository).
+The only game that has some similarities (but not equality) on UDP is **<u>Burnout Paradise</u>** (NFS Most Wanted too but is more different).
+It was tried to forward MoHH2 UDP packets to a Burnout Paradise host (also on NFSMW), but even if the communication is "working" the client and host don't understand each other (see branch **feature/nfsmw-packet-forward** and **feature/nfsmw-packet-forward** on the server repository).
 
-Conclusion : **requires more analysis on Burnous Paradise**. It could help to understand MoHH2 TCP/UDP packets.
+Conclusion : almost sure it is **unusable**. Nonetheless it could help to understand MoHH2 TCP/UDP packets.
